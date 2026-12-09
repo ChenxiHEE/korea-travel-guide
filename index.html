@@ -671,11 +671,28 @@ svg.leaflet-image-layer.leaflet-interactive path {
 @media(max-width:730px){.shell{padding-left:13px;padding-right:13px}.mapgrid{grid-template-columns:1fr}.nearby{max-height:none}#map{height:clamp(350px,57vh,590px)}.brand{padding-top:15px}.brandmeta{font-size:11px}.tab{padding:0 17px}.overgrid{grid-template-columns:1fr}.dayheading{align-items:start}.group summary{grid-template-columns:88px 1fr auto;gap:7px}.group .time{font-size:12px}.bar{gap:3px 6px}.bar .toggle{padding:5px 9px}}
 @media(max-width:360px){.brandmeta{display:none}.dayheading{display:block}.dayheading .toggle{margin-top:5px}.group summary{grid-template-columns:74px 1fr auto}}
 @media print{.head .tabs,.rail,.links,.dayheading button,#mapview,footer{display:none!important}.group,.over,.place{break-inside:avoid}}
-</style></head>
+</style><style>.revisions{margin:-9px 0 17px}.revision-body{padding:0 13px 12px}.revision-entry{border-top:1px solid var(--line);padding:9px 0}.revision-entry ul{padding:0;list-style:none;margin:4px 0 0}.revision-entry li{margin:6px 0;font-size:13px;line-height:1.55}.revision-entry .chip{margin-top:0;min-width:34px;text-align:center}.revision-entry .removed{color:#823232;background:#fae8e5}.revision-entry .move{color:#164b76;background:#e6eff6}</style></head>
 <body>
 <header class="head"><div class="shell"><div class="brand"><div><div class="eyebrow">SEOUL → BUSAN / PUBLIC GUIDE</div><h1>首尔到釜山</h1></div><div class="brandmeta tiny">路线公开版<br>6 天 · 5 晚</div></div><nav class="tabs" role="tablist" aria-label="网页页签"><button class="tab" id="tabtrip" role="tab" aria-controls="tripview" aria-selected="true" data-view="trip">行程</button><button class="tab" id="tabmap" role="tab" aria-controls="mapview" aria-selected="false" data-view="map" tabindex="-1">地图</button></nav></div></header>
 <main class="shell"><nav id="dates" class="rail" aria-label="选择日期"></nav>
-<section id="tripview" role="tabpanel" aria-labelledby="tabtrip"><details class="over" id="overview"><summary>六天总览 · 区域与交通</summary><div class="overgrid"><div><p class="key">首尔与釜山的六日路线：古着、面包、汤饭、海岸与电影殿堂。</p><p class="key">公开分享版不包含实际出行日期、航班信息、住宿和预约。</p></div><div id="routes"></div></div></details><div id="tripcontent"></div></section>
+<section id="tripview" role="tabpanel" aria-labelledby="tabtrip"><details class="over" id="overview"><summary>六天总览 · 区域与交通</summary><div class="overgrid"><div><p class="key">首尔与釜山的六日路线：古着、面包、汤饭、海岸与电影殿堂。</p><p class="key">公开分享版不包含实际出行日期、航班信息、住宿和预约。</p></div><div id="routes"></div></div></details>
+<details class="over revisions" id="changelog"><summary>行程修改记录 · 新增／删减／调整</summary>
+<div class="revision-body"><p class="tiny">按版本倒序排列。公开版只记录第几天及地点，不显示实际出行日期或预约资料。</p>
+<section class="revision-entry" aria-labelledby="rev-2"><h3 id="rev-2">第 2 版｜餐饮去重与新增备选</h3><ul>
+<li><span class="chip booked">新增</span> 第 3 天汝矣岛：Vezzly 面包，可替换草莓糯米糕。</li>
+<li><span class="chip booked">新增</span> 第 5 天田浦：GOOF 黑胶咖啡，逛 Pori Vintage 后可顺路去。</li>
+<li><span class="chip booked">新增</span> 第 6 天海云台：OPS Bakery，作为外带面包或点心备选。</li>
+<li><span class="chip removed">删减</span> 第 4 天移除重复的 Working Holiday；第 6 天仍可选它吃海景早午餐。</li>
+<li><span class="chip removed">删减</span> 第 3 天移除重复的古来思鱼糕；第 6 天仍保留快餐备选。</li>
+<li><span class="chip move">调整</span> 第 4 天在青沙浦就近选 Cheongsa Foret 咖啡或踏石展望台，不为喝咖啡提前折回海云台。</li>
+</ul></section>
+<section class="revision-entry" aria-labelledby="rev-1"><h3 id="rev-1">第 1 版｜首次公开前的路线调整</h3><ul>
+<li><span class="chip booked">新增</span> 第 2 天汉南洞加入 Passion5、L’Atelier 和 Milestone Coffee，作为面包、早午餐和咖啡备选。</li>
+<li><span class="chip booked">新增</span> 第 3 天加入汝矣岛；第 5 天加入电影殿堂，和 Centum City 放在一起。</li>
+<li><span class="chip booked">新增</span> 第 4 天加入青沙浦 Cheongsa Foret 海景咖啡，作为下车后的备选。</li>
+<li><span class="chip removed">删减</span> 不另跑狎鸥亭和广安里，给汉南洞、明洞和海云台留时间。</li>
+<li><span class="chip move">调整</span> 第 3 天改为上午逛汝矣岛、下午转场；第 4 天明确从尾浦搭胶囊小火车去青沙浦；返程日增加机场接驳缓冲。</li>
+</ul></section></div></details><div id="tripcontent"></div></section>
 <section id="mapview" role="tabpanel" aria-labelledby="tabmap" hidden><div class="bar"><div class="switches" aria-label="城市"><button class="toggle" data-city="s" aria-pressed="true">首尔</button><button class="toggle" data-city="b" aria-pressed="false">釜山</button></div><label>日期 <select id="mapday" aria-label="地图日期"></select></label><label>类别 <select id="mapkind" aria-label="地点类别"><option value="all">全部</option><option value="food">美食</option><option value="shop">购物</option><option value="spot">景点</option><option value="transport">交通</option><option value="stay">住宿</option></select></label><label><input type="checkbox" id="mapalt">显示备选</label></div><p id="mapcount" class="count tiny" aria-live="polite"></p><div class="mapgrid"><div class="mapbox"><div id="map" aria-label="实际地点地图"></div><div id="tilenote" class="tile-note" hidden>底图未加载；仍可查看标记和地点列表</div><div class="legend" id="legend"></div><div class="mapfeedback" id="routelegend" hidden>虚线是尾浦 → 青沙浦的方向示意，不是轨道轨迹或步行导航。</div></div><aside id="maplist" class="nearby" aria-label="地图地点列表"></aside></div></section>
 <footer>路线以片区为单位；建议与参考价可能变化。页面可离线查看，底图和导航需要联网。</footer></main><div id="toast" role="status" hidden></div>
 <noscript><p class="shell">请在允许 JavaScript 的浏览器打开此 HTML 文件，以切换日期和地图。</p></noscript>
